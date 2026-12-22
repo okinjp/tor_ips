@@ -699,6 +699,7 @@
 2a03:4000:13:7c3:dead:beef:ca1f:1337
 2a03:4000:17:a15:d4db:fbff:fef4:8b7b
 2a03:4000:1d:b7a:782f:17ff:fef0:a708
+2a03:4000:1e:1f92:94be:c9ff:fe44:973c
 2a03:4000:1e:7d4:84fb:5fff:fef3:9d56
 2a03:4000:1e:81:c835:7dff:fe90:3ed5
 2a03:4000:21:8a8:dead:beef:ca1f:1337
@@ -1016,6 +1017,7 @@
 2a0f:e586:18dc:2c00::1
 2a0f:e586:f:f::182
 2a0f:e586:f:f:9d3a:a853:b006:a45d
+2a0f:e586:f:f:a052:2166:bef9:a432
 2a0f:e586:f:f:ab5e:e531:3033:45bd
 2a0f:e586:f:f:baa4:d491:90be:dca5
 2a0f:e586:f:f:c94a:de42:aac1:9045
